@@ -1,0 +1,71 @@
+HTTP/2 200 
+date: Thu, 24 Dec 2026 20:18:52 GMT
+content-type: application/json; charset=utf-8
+content-length: 509
+access-control-allow-credentials: true
+cache-control: max-age=43200
+etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1790812826
+age: 22400
+accept-ranges: bytes
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5X83DV%2FSLNSIcsTWnoIg99134RD%2BgpeZrHlBtTvriQhkXiAAs05oWs%2FeMHC3yuoxmnag84NSI%2BpLzpkpSqabcFCjMKujccChQP6C%2FOfxKgKUFJX9wAcZV9gmw6yS4D6ELoETOUBR94B0uaEh2fb1"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f24c37bc3a5c7a-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}afribu.com_2zpz7udoynz@server:~$ 
+afribu.com_2zpz7udoynz@server:~$ curl -I https://jsonplaceholder.typicode.com/users/1
+HTTP/2 200 
+date: Thu, 24 Dec 2026 20:19:48 GMT
+content-type: application/json; charset=utf-8
+content-length: 509
+access-control-allow-credentials: true
+cache-control: max-age=43200
+etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1790812826
+age: 22455
+accept-ranges: bytes
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=t02ZTReFFkGWSdWt4oUjzahXx9Lh0lV1ZKWgMaoH1ZYICvSt4X%2FdVSWF42%2FDhgXIYlfNPG5HM%2B9bhvj4VqPaS%2Fct8rxPxlAWXCk9vt65DSgyWXekwTwlEARTrG2ie1WwwUpkW207LM64g3lH%2BY2t"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f24d941b1a261f-LHR
+alt-svc: h3=":443"; ma=86400
