@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/*
+  Tailwind CSS v4 theme tokens for the NilePantry brand.
+  Layout, components, spacing, states and responsiveness are implemented
+  with Tailwind utility classes directly in index.html.
+*/
+@theme {
+  --color-nile: #1B5E20;
+  --color-leaf: #F1F8E9;
+  --color-ink: #1F2933;
+  --color-sun: #F9A825;
+  --color-pantry: #FF9800;
+  --color-status: #8A4B00;
+  --color-alert: #C62828;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
