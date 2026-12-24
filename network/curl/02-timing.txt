@@ -1,0 +1,6 @@
+DNS lookup: 0.022166s
+TCP connection: 0.049950s
+TLS handshake: 0.083385s
+Start transfer: 0.104400s
+Total time: 0.104450s
+HTTP status: 200
