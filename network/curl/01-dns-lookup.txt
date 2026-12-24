@@ -1,0 +1,6 @@
+104.21.59.19    STREAM jsonplaceholder.typicode.com
+104.21.59.19    DGRAM  
+104.21.59.19    RAW    
+172.67.167.151  STREAM 
+172.67.167.151  DGRAM  
+172.67.167.151  RAW   
