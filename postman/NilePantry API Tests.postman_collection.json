@@ -58,6 +58,15 @@
           "script": {
             "type": "text/javascript",
             "exec": [
+              ""
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
               "pm.test(\"Status code is 201 Created\", function () {",
               "    pm.expect(pm.response.code).to.eql(201);",
               "});",
